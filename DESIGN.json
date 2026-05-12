@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-05T11:05:00.000Z",
+  "title": "Design System: wooom Editorial System",
+  "extensions": {
+    "colorMeta": {
+      "rust-5": {
+        "role": "primary",
+        "displayName": "Rust",
+        "canonical": "#D44A1C",
+        "tonalRamp": ["#2D1006", "#59200D", "#863013", "#AB3C17", "#D44A1C", "#E46C44", "#E89073", "#EEB3A0", "#F2CCC0", "#F5DED6", "#F7ECE8", "#FBF6F4"]
+      },
+      "rust-4": {
+        "role": "primary",
+        "displayName": "Rust Deep",
+        "canonical": "#AB3C17",
+        "tonalRamp": ["#2D1006", "#59200D", "#863013", "#AB3C17", "#D44A1C", "#E46C44", "#E89073", "#EEB3A0", "#F2CCC0", "#F5DED6", "#F7ECE8", "#FBF6F4"]
+      },
+      "rust-3": {
+        "role": "primary",
+        "displayName": "Rust Ember",
+        "canonical": "#863013",
+        "tonalRamp": ["#2D1006", "#59200D", "#863013", "#AB3C17", "#D44A1C", "#E46C44", "#E89073", "#EEB3A0", "#F2CCC0", "#F5DED6", "#F7ECE8", "#FBF6F4"]
+      },
+      "honey-7": {
+        "role": "secondary",
+        "displayName": "Honey",
+        "canonical": "#F7E16A",
+        "tonalRamp": ["#25210E", "#453D17", "#6F6220", "#A08B22", "#DFBF20", "#F0D342", "#F7E16A", "#F3E495", "#F3E9BA", "#F4EED2", "#F7F4E3", "#FBFAF4"]
+      },
+      "neutral-1": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#0A0A0A",
+        "tonalRamp": ["#0A0A0A", "#1F1F1F", "#343433", "#494948", "#5E5E5D", "#737371", "#898886", "#9E9D9A", "#B3B2AF", "#C8C7C4", "#DDDCD8", "#F2F1ED"]
+      },
+      "neutral-6": {
+        "role": "neutral",
+        "displayName": "Mute",
+        "canonical": "#737371",
+        "tonalRamp": ["#0A0A0A", "#1F1F1F", "#343433", "#494948", "#5E5E5D", "#737371", "#898886", "#9E9D9A", "#B3B2AF", "#C8C7C4", "#DDDCD8", "#F2F1ED"]
+      },
+      "neutral-8": {
+        "role": "neutral",
+        "displayName": "Pale",
+        "canonical": "#9E9D9A",
+        "tonalRamp": ["#0A0A0A", "#1F1F1F", "#343433", "#494948", "#5E5E5D", "#737371", "#898886", "#9E9D9A", "#B3B2AF", "#C8C7C4", "#DDDCD8", "#F2F1ED"]
+      },
+      "neutral-12": {
+        "role": "neutral",
+        "displayName": "Cream",
+        "canonical": "#F2F1ED",
+        "tonalRamp": ["#0A0A0A", "#1F1F1F", "#343433", "#494948", "#5E5E5D", "#737371", "#898886", "#9E9D9A", "#B3B2AF", "#C8C7C4", "#DDDCD8", "#F2F1ED"]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface (Cream)",
+        "canonical": "#F2F1ED"
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Text Primary (Ink)",
+        "canonical": "#0A0A0A"
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Text Secondary (Mute)",
+        "canonical": "#737371"
+      },
+      "text-tertiary": {
+        "role": "neutral",
+        "displayName": "Text Tertiary (Pale)",
+        "canonical": "#9E9D9A"
+      },
+      "action-primary": {
+        "role": "primary",
+        "displayName": "Action Primary (Rust)",
+        "canonical": "#D44A1C"
+      },
+      "action-primary-hover": {
+        "role": "primary",
+        "displayName": "Action Primary Hover (Rust Deep)",
+        "canonical": "#AB3C17"
+      },
+      "action-primary-active": {
+        "role": "primary",
+        "displayName": "Action Primary Active (Rust Ember)",
+        "canonical": "#863013"
+      },
+      "action-primary-soft": {
+        "role": "primary",
+        "displayName": "Action Primary Soft (Focus Ring)",
+        "canonical": "rgba(212, 74, 28, 0.35)"
+      },
+      "mark": {
+        "role": "secondary",
+        "displayName": "Mark (Honey)",
+        "canonical": "#F7E16A"
+      },
+      "border-primary": {
+        "role": "neutral",
+        "displayName": "Border Primary",
+        "canonical": "rgba(10, 10, 10, 0.12)"
+      },
+      "border-secondary": {
+        "role": "neutral",
+        "displayName": "Border Secondary",
+        "canonical": "rgba(10, 10, 10, 0.08)"
+      },
+      "surface-hover": {
+        "role": "neutral",
+        "displayName": "Surface Hover",
+        "canonical": "rgba(10, 10, 10, 0.04)"
+      },
+      "surface-soft": {
+        "role": "neutral",
+        "displayName": "Surface Soft",
+        "canonical": "rgba(10, 10, 10, 0.03)"
+      },
+      "surface-glass": {
+        "role": "neutral",
+        "displayName": "Surface Glass (Nav backdrop)",
+        "canonical": "rgba(242, 241, 237, 0.94)"
+      },
+      "destructive": {
+        "role": "tertiary",
+        "displayName": "Destructive",
+        "canonical": "#B3261E"
+      },
+      "destructive-soft": {
+        "role": "tertiary",
+        "displayName": "Destructive Soft (Focus Ring)",
+        "canonical": "rgba(179, 38, 30, 0.15)"
+      },
+      "destructive-bg": {
+        "role": "tertiary",
+        "displayName": "Destructive Background (Alert)",
+        "canonical": "rgba(179, 38, 30, 0.04)"
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Page H1 — retreat and category mastheads. Oversized, fluid clamp size." },
+      "headline": { "displayName": "Headline", "purpose": "Section H2s and major headings inside an article or chapter." },
+      "title": { "displayName": "Title", "purpose": "Article H3, ranked numerals, card titles." },
+      "body": { "displayName": "Body", "purpose": "Default paragraph copy. Cap line length 65–75ch." },
+      "label": { "displayName": "Label", "purpose": "Buttons, nav, CTAs. 14px is the floor for anything clickable." },
+      "caption": { "displayName": "Caption", "purpose": "Static micro-labels — eyebrows, metadata strips. Never on a click target." }
+    },
+    "shadows": [
+      { "name": "shadow-xs", "value": "0 1px 2px rgba(10,10,10,0.06)", "purpose": "Static 1px-style lift." },
+      { "name": "shadow-sm", "value": "0 2px 6px rgba(10,10,10,0.08)", "purpose": "Subtle resting elevation." },
+      { "name": "shadow-md", "value": "0 6px 16px -4px rgba(10,10,10,0.12)", "purpose": "Modest elevation, popovers." },
+      { "name": "shadow-lg", "value": "0 12px 32px -12px rgba(10,10,10,0.20)", "purpose": "Active in code — Card interactive hover." },
+      { "name": "shadow-xl", "value": "0 24px 60px -20px rgba(10,10,10,0.30)", "purpose": "Modal-class elevation." },
+      { "name": "shadow-inner", "value": "inset 0 1px 2px rgba(10,10,10,0.06)", "purpose": "Pressed / inset surface." }
+    ],
+    "motion": [
+      { "name": "ease-quick", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Snap-in — UI tooltips, small reveals (ease-out-expo)." },
+      { "name": "ease-natural", "value": "cubic-bezier(0.32, 0.72, 0, 1)", "purpose": "Editorial transitions — accordions, panels (iOS-style)." },
+      { "name": "ease-linear", "value": "cubic-bezier(0, 0, 1, 1)", "purpose": "Marquee, constant-rate motion." },
+      { "name": "spring-arrival", "value": "spring(stiffness=200, damping=30, bounce=0)", "purpose": "Element arrival — nav reveal, materializing content." },
+      { "name": "duration-flick", "value": "75ms", "purpose": "Hover paint flick." },
+      { "name": "duration-default", "value": "150ms", "purpose": "Default UI transition." },
+      { "name": "duration-color", "value": "200ms", "purpose": "Color / opacity shifts." },
+      { "name": "duration-accordion", "value": "320ms", "purpose": "Accordion / panel open." },
+      { "name": "duration-spring", "value": "450ms", "purpose": "Nav reveal spring." },
+      { "name": "duration-scroll", "value": "800ms", "purpose": "Scroll-pinned logo flip." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" },
+      { "name": "page-max", "value": "1440px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single-action CTA. Rust fill, cream text, uppercase mono. Hover darkens to rust-4; active to rust-3 plus a 0.98 scale.",
+      "html": "<button class=\"ds-btn-primary\">SUBSCRIBE TO THE SUNDAY LETTER</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 20px; background: var(--action-primary, #D44A1C); color: var(--surface, #F2F1ED); border: 1px solid var(--action-primary, #D44A1C); border-radius: 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500; line-height: 1.2; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), transform 100ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-primary:hover { background: var(--action-primary-hover, #AB3C17); border-color: var(--action-primary-hover, #AB3C17); } .ds-btn-primary:active { background: var(--action-primary-active, #863013); border-color: var(--action-primary-active, #863013); transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 2px solid var(--action-primary, #D44A1C); outline-offset: 2px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Quiet secondary action. Transparent fill, ink text, soft border that darkens on hover.",
+      "html": "<button class=\"ds-btn-ghost\">VIEW ALL ISSUES</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 20px; background: transparent; color: var(--text-primary, #0A0A0A); border: 1px solid var(--border-primary, rgba(10,10,10,0.12)); border-radius: 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500; line-height: 1.2; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-ghost:hover { background: var(--surface-hover, rgba(10,10,10,0.04)); border-color: var(--text-primary, #0A0A0A); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--action-primary-soft, rgba(212,74,28,0.35)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Default Pill",
+      "kind": "chip",
+      "refersTo": "pill-default",
+      "description": "Editorial meta pill. Cream fill, ink text, soft border. Used for tags, filters, and category chips.",
+      "html": "<span class=\"ds-pill-default\">REFLECTIONS · FIELD NOTES</span>",
+      "css": ".ds-pill-default { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: var(--surface, #F2F1ED); color: var(--text-primary, #0A0A0A); border: 1px solid var(--border-primary, rgba(10,10,10,0.12)); border-radius: 9999px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500; line-height: 1.2; letter-spacing: 0.12em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Accent Pill",
+      "kind": "chip",
+      "refersTo": "pill-accent",
+      "description": "Featured meta pill. Rust fill, cream text. Reserved for 'this is special'.",
+      "html": "<span class=\"ds-pill-accent\">EDITOR'S CHOICE</span>",
+      "css": ".ds-pill-accent { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: var(--action-primary, #D44A1C); color: var(--surface, #F2F1ED); border: 1px solid var(--action-primary, #D44A1C); border-radius: 9999px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500; line-height: 1.2; letter-spacing: 0.12em; text-transform: uppercase; }"
+    },
+    {
+      "name": "Surface Card",
+      "kind": "card",
+      "refersTo": "card-surface",
+      "description": "The default editorial card. Cream fill, soft border, 14px radius. Optional interactive hover lifts 2px with a long shadow.",
+      "html": "<article class=\"ds-card-surface\"><span class=\"ds-card-tick\">FIELD DISPATCH · 04 · MAY</span><h3 class=\"ds-card-title\">A morning without ceremony.</h3><p class=\"ds-card-body\">Slow mornings, hot water, and the particular quiet of a room without intention.</p></article>",
+      "css": ".ds-card-surface { display: block; padding: 24px; background: var(--surface, #F2F1ED); border: 1px solid var(--border-primary, rgba(10,10,10,0.12)); border-radius: 14px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1); cursor: pointer; } .ds-card-surface:hover { transform: translateY(-2px); border-color: var(--text-primary, #0A0A0A); box-shadow: 0 12px 32px -12px rgba(10,10,10,0.20); } .ds-card-tick { display: block; margin-bottom: 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-secondary, #737371); } .ds-card-title { margin: 0 0 12px 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-size: clamp(1.375rem, 2.4vw, 1.75rem); font-weight: 500; line-height: 1.1; letter-spacing: -0.015em; color: var(--text-primary, #0A0A0A); } .ds-card-body { margin: 0; font-family: 'Jost', system-ui, sans-serif; font-size: 1.0625rem; font-weight: 300; line-height: 1.55; color: var(--text-primary, #0A0A0A); }"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input-default",
+      "description": "Cream fill, soft border. Hover darkens border; focus shifts border to rust and adds a soft rust ring. Error state uses the destructive family.",
+      "html": "<input class=\"ds-input\" type=\"email\" placeholder=\"name@domain.com\" />",
+      "css": ".ds-input { width: 100%; padding: 10px 14px; background: var(--surface, #F2F1ED); color: var(--text-primary, #0A0A0A); border: 1px solid var(--border-primary, rgba(10,10,10,0.12)); border-radius: 8px; font-family: 'Jost', system-ui, sans-serif; font-size: 14px; font-weight: 300; line-height: 1.55; transition: border-color 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-input::placeholder { color: var(--text-tertiary, #9E9D9A); } .ds-input:hover { border-color: var(--text-secondary, #737371); } .ds-input:focus-visible { outline: none; border-color: var(--action-primary, #D44A1C); box-shadow: 0 0 0 2px var(--action-primary-soft, rgba(212,74,28,0.35)); }"
+    },
+    {
+      "name": "Top Nav",
+      "kind": "nav",
+      "refersTo": "nav-top",
+      "description": "Fixed 48px bar. Cream-glass background (94% surface + 8px backdrop-blur), soft bottom divider. Wordmark left, link cluster right inside a 1440px page container.",
+      "html": "<nav class=\"ds-topnav\"><div class=\"ds-topnav-inner\"><span class=\"ds-topnav-mark\">wooom</span><div class=\"ds-topnav-links\"><a class=\"ds-topnav-link\" href=\"#\">JOURNAL</a><a class=\"ds-topnav-link\" href=\"#\">RETREATS</a><a class=\"ds-topnav-link\" href=\"#\">SUBSCRIBE</a></div></div></nav>",
+      "css": ".ds-topnav { position: fixed; top: 0; left: 0; right: 0; z-index: 40; background: var(--surface-glass, rgba(242,241,237,0.94)); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--border-primary, rgba(10,10,10,0.12)); } .ds-topnav-inner { display: flex; align-items: center; justify-content: space-between; height: 48px; max-width: 1440px; margin: 0 auto; padding: 0 32px; } .ds-topnav-mark { font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 18px; font-weight: 500; letter-spacing: -0.02em; color: var(--text-primary, #0A0A0A); } .ds-topnav-links { display: flex; align-items: center; gap: 24px; } .ds-topnav-link { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-primary, #0A0A0A); text-decoration: none; transition: color 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-topnav-link:hover { color: var(--action-primary, #D44A1C); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "An elegant, modern editorial page about health and wellness.",
+    "overview": "The wooom system is a magazine on a screen. It carries the slow-living, place-rooted voice of an Icelandic editorial publication into a modern web context without translating into web vocabulary. Pages read like Sunday-morning long-form, not like product UI. The interior is warm and contemplative — a cream surface holds ink text, accented by a single rust orange that signals every action. Type does the heavy lifting; chrome stays out of the way.",
+    "keyCharacteristics": [
+      "Cream + ink + a single rust accent — Restrained color strategy, brand discipline",
+      "Editorial pacing — generous margins, big section breaks, type leads layout",
+      "Place-specific over generic — names, hours, weather, lunar phase carry the brand",
+      "Magazine-shape — a hero is one article, a CTA is 'Subscribe to the Sunday letter'",
+      "Token-led — every value lives in globals.css, never hand-tuned on a component"
+    ],
+    "rules": [
+      { "name": "The One Voice Rule", "body": "The rust accent is the only action color and appears on ≤10% of any given screen. Multiple accent colors compete; one accent commits.", "section": "colors" },
+      { "name": "The Tinted Neutrals Rule", "body": "Never use #000 or #fff. Surfaces are tinted toward warm — #F2F1ED for cream, #0A0A0A for ink. Anything cooler reads institutional; this brand is interior.", "section": "colors" },
+      { "name": "The Speak in Semantic Rule", "body": "Components reach for semantic tokens (bg-surface, text-action-primary, border-border-primary) before raw scale steps. State tokens replace what would otherwise be hardcoded hex values.", "section": "colors" },
+      { "name": "The 14px Floor Rule", "body": "Anything clickable picks text-action (14px) or larger. Tick (10px) and Caption (12px) are static metadata only — never on a button, link, or filter.", "section": "typography" },
+      { "name": "The No-Inline-fontSize Rule", "body": "Type sizes come from tokens — never style={{ fontSize: ... }}. Each token bundles font-size, line-height, and letter-spacing in one Tailwind utility.", "section": "typography" },
+      { "name": "The Cormorant-As-Override Rule", "body": "Cormorant is opt-in for an editorial subtree, not the default. Add data-typeface=\"cormorant\" on a wrapper to swap Display + Heading for that subtree only.", "section": "typography" },
+      { "name": "The Flat-By-Default Rule", "body": "Surfaces are flat at rest. Shadows appear only as a response to state — interactive card hover, focus rings on inputs. Never as decoration.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do reach for semantic tokens (bg-surface, text-action-primary, border-border-primary) before raw scale steps (bg-rust-5).",
+      "Do use the state tokens (action-primary-hover, surface-hover, destructive, destructive-soft, surface-glass, etc.) instead of hand-tuned hex or rgba.",
+      "Do pick a token from the type scale (text-display-l, text-h1, text-body-lead, text-action, text-tick) for every text element.",
+      "Do use cd-page for the centered max-1440 container — never reinvent mx-auto max-w-[1440px] px-8.",
+      "Do name the place. Reykjanes, Þórsmörk, hverabrauð, 64°08′ N, lunar phase 0.18 — specifics carry the brand.",
+      "Do use 14px (text-action) as the floor for anything clickable.",
+      "Do keep surfaces flat at rest; reserve shadow for interactive hover."
+    ],
+    "donts": [
+      "Don't look like a SaaS marketing template. No floating product screenshots, tilted 3D mockups, big-number metric cards as the hero, '10,000 readers' proof points, or 'Get started free' CTAs.",
+      "Don't use gradient text or gradient buttons. No background-clip: text.",
+      "Don't ship identical 3-up feature grids of icon + heading + body. If three things appear in a row, they earn it through content.",
+      "Don't drift into the Vercel / Linear / Stripe / shadcn-default landing-page silhouette — dark hero, glow accent, marquee of logos.",
+      "Don't use the premium-wellness gauzy aesthetic (Goop / Gwyneth) — soft-focus product photography, beige-on-beige.",
+      "Don't use Calm / Headspace app polish — friendly gradient illustrations, oversized rounded buttons, smiley copy.",
+      "Don't use boutique-hotel resort marketing — drone footage, 'Reserve' in a beige box, gold serif over a sunset.",
+      "Don't hardcode a hex or rgba on a component. If a value isn't in globals.css, add it as a semantic token first, then use it.",
+      "Don't write style={{ fontSize: ... }} — pick a type-scale token.",
+      "Don't use an arbitrary text-[Xpx] (or text-[Xrem], text-[Xem]) — round to the closest scale token instead. The 14 type tokens are the only sizes allowed.",
+      "Don't override a type token with leading-[X] or tracking-[X]. Each token bundles font-size + line-height + letter-spacing as one decision; pick a different token rather than override.",
+      "Don't use text-tick (10px) or text-caption (12px) on a click target.",
+      "Don't use #000 or #fff. Use text-primary (#0A0A0A) and surface (#F2F1ED) instead.",
+      "Don't loop ambient animations or stagger card-entrance grids on scroll. Decorative motion lives at one or two designed moments per page.",
+      "Don't use multiple accent colors. The rust is the only action color; multiple accents dilute the One Voice Rule."
+    ]
+  }
+}

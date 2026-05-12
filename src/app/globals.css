@@ -1,0 +1,508 @@
+@import "tailwindcss";
+
+:root {
+  /* ═══════════════════════════════════════════════
+     Wooom Color System — 5 scales × 12 steps
+     Dark (1) → Light (12)
+     Ported from wooom/src/app/globals.css
+     ═══════════════════════════════════════════════ */
+
+  /* Earth — primary warm tones */
+  --earth-1:  #2B2115;
+  --earth-2:  #4B3B27;
+  --earth-3:  #69553B;
+  --earth-4:  #856E51;
+  --earth-5:  #A08869;
+  --earth-6:  #B9A182;
+  --earth-7:  #C7B091;
+  --earth-8:  #D4BEA1;
+  --earth-9:  #E0CCB3;
+  --earth-10: #EADAC6;
+  --earth-11: #F3E8DA;
+  --earth-12: #FBF6F0;
+
+  /* Purple — mystical accent */
+  --purple-1:  #1E142B;
+  --purple-2:  #36274B;
+  --purple-3:  #4F3B6A;
+  --purple-4:  #685186;
+  --purple-5:  #8169A1;
+  --purple-6:  #9A82BA;
+  --purple-7:  #A991C8;
+  --purple-8:  #B7A1D5;
+  --purple-9:  #C6B3E1;
+  --purple-10: #D6C6EB;
+  --purple-11: #E5DAF4;
+  --purple-12: #F5F0FB;
+
+  /* Green — nature tones */
+  --green-1:  #142B1A;
+  --green-2:  #274B30;
+  --green-3:  #3B6A47;
+  --green-4:  #51865E;
+  --green-5:  #69A177;
+  --green-6:  #82BA90;
+  --green-7:  #91C89F;
+  --green-8:  #A1D5AE;
+  --green-9:  #B3E1BE;
+  --green-10: #C6EBCF;
+  --green-11: #DAF4E0;
+  --green-12: #F0FBF3;
+
+  /* Neutral — linear tonal scale from ink to cream.
+     Endpoints: neutral-1 = #0A0A0A (cd-ink), neutral-12 = #F2F1ED (cd-bg).
+     Intermediate steps linearly interpolated to preserve tone throughout. */
+  --neutral-1:  #0A0A0A;
+  --neutral-2:  #1F1F1F;
+  --neutral-3:  #343433;
+  --neutral-4:  #494948;
+  --neutral-5:  #5E5E5D;
+  --neutral-6:  #737371;
+  --neutral-7:  #898886;
+  --neutral-8:  #9E9D9A;
+  --neutral-9:  #B3B2AF;
+  --neutral-10: #C8C7C4;
+  --neutral-11: #DDDCD8;
+  --neutral-12: #F2F1ED;
+
+  /* Honey — highlight / marker yellow, built from cd-mark (#F7E16A at step 7) */
+  --honey-1:  #25210E;
+  --honey-2:  #453D17;
+  --honey-3:  #6F6220;
+  --honey-4:  #A08B22;
+  --honey-5:  #DFBF20;
+  --honey-6:  #F0D342;
+  --honey-7:  #F7E16A;
+  --honey-8:  #F3E495;
+  --honey-9:  #F3E9BA;
+  --honey-10: #F4EED2;
+  --honey-11: #F7F4E3;
+  --honey-12: #FBFAF4;
+
+  /* Rust — main brand scale, built from cd-accent (#D44A1C at step 5) */
+  --rust-1:  #2D1006;
+  --rust-2:  #59200D;
+  --rust-3:  #863013;
+  --rust-4:  #AB3C17;
+  --rust-5:  #D44A1C;
+  --rust-6:  #E46C44;
+  --rust-7:  #E89073;
+  --rust-8:  #EEB3A0;
+  --rust-9:  #F2CCC0;
+  --rust-10: #F5DED6;
+  --rust-11: #F7ECE8;
+  --rust-12: #FBF6F4;
+
+  /* Warm — terracotta/peach */
+  --warm-1:  #3B2118;
+  --warm-2:  #5C3628;
+  --warm-3:  #7D4C39;
+  --warm-4:  #9E634C;
+  --warm-5:  #BE7B61;
+  --warm-6:  #D49478;
+  --warm-7:  #E0A890;
+  --warm-8:  #EAC0AD;
+  --warm-9:  #F2D5C4;
+  --warm-10: #F7E5D8;
+  --warm-11: #FBF0E8;
+  --warm-12: #FDF8F4;
+
+  /* Semantic aliases */
+  --sand: var(--earth-10);
+  --sand-light: var(--earth-11);
+  --sand-dark: var(--earth-7);
+  --earth: var(--earth-4);
+  --earth-dark: var(--earth-2);
+  --gold: var(--earth-6);
+  --charcoal: var(--neutral-1);
+  --text: var(--neutral-2);
+
+  /* ═══════════════════════════════════════════════
+     Claude Design palette — cd-* namespace
+     Added 2026-04-23 for pixel-for-pixel port of
+     Claude Design prototypes. Lives alongside wooom
+     earth/purple/green/neutral/warm tokens.
+     ═══════════════════════════════════════════════ */
+  /* Semantic tokens — category-encoded, derived from palette scales */
+  --surface:          var(--neutral-12);
+  --text-primary:     var(--neutral-1);
+  --text-secondary:   var(--neutral-6);
+  --text-tertiary:    var(--neutral-8);
+  --action-primary:      var(--rust-5);
+  --action-primary-soft: rgba(212, 74, 28, 0.35);
+  --mark:                var(--honey-7);
+  --border-primary:   rgba(10, 10, 10, 0.12);
+  --border-secondary: rgba(10, 10, 10, 0.08);
+
+  /* State tokens — interactive states + destructive feedback.
+     Added 2026-05-05 to replace hardcoded #B3261E, rgba hover steps,
+     and rgba glass values that had previously leaked into components. */
+  --action-primary-hover:  var(--rust-4);              /* #AB3C17 */
+  --action-primary-active: var(--rust-3);              /* #863013 */
+  --destructive:           #B3261E;
+  --destructive-hover:     #8A1E17;                    /* destructive button hover */
+  --destructive-soft:      rgba(179, 38, 30, 0.15);    /* error focus ring */
+  --destructive-bg:        rgba(179, 38, 30, 0.04);    /* subtle alert bg */
+  --surface-hover:         rgba(10, 10, 10, 0.04);     /* interactive hover, input disabled */
+  --surface-soft:          rgba(10, 10, 10, 0.03);     /* ghost cards, very-quiet bg */
+  --surface-glass:         rgba(242, 241, 237, 0.94);  /* fixed-nav glass */
+
+  /* Elevation — flat-by-default; lg is the only one wired in code today,
+     used for interactive Card hover. Others are documented but available. */
+  --shadow-xs:    0 1px 2px rgba(10, 10, 10, 0.06);
+  --shadow-sm:    0 2px 6px rgba(10, 10, 10, 0.08);
+  --shadow-md:    0 6px 16px -4px rgba(10, 10, 10, 0.12);
+  --shadow-lg:    0 12px 32px -12px rgba(10, 10, 10, 0.20);
+  --shadow-xl:    0 24px 60px -20px rgba(10, 10, 10, 0.30);
+  --shadow-inner: inset 0 1px 2px rgba(10, 10, 10, 0.06);
+
+  /* Motion — easing curves. Durations stay on Tailwind's defaults
+     (duration-150 / 200 etc.); custom curves are the wooom-specific bit. */
+  --ease-quick:   cubic-bezier(0.16, 1, 0.3, 1);    /* snap-in, ease-out-expo */
+  --ease-natural: cubic-bezier(0.32, 0.72, 0, 1);   /* iOS-style, accordions / panels */
+
+  --cd-r-sm: 8px;
+  --cd-r-md: 14px;
+  --cd-r-lg: 20px;
+}
+
+@theme inline {
+  /* Full Earth scale */
+  --color-earth-1: var(--earth-1);
+  --color-earth-2: var(--earth-2);
+  --color-earth-3: var(--earth-3);
+  --color-earth-4: var(--earth-4);
+  --color-earth-5: var(--earth-5);
+  --color-earth-6: var(--earth-6);
+  --color-earth-7: var(--earth-7);
+  --color-earth-8: var(--earth-8);
+  --color-earth-9: var(--earth-9);
+  --color-earth-10: var(--earth-10);
+  --color-earth-11: var(--earth-11);
+  --color-earth-12: var(--earth-12);
+
+  /* Full Purple scale */
+  --color-purple-1: var(--purple-1);
+  --color-purple-2: var(--purple-2);
+  --color-purple-3: var(--purple-3);
+  --color-purple-4: var(--purple-4);
+  --color-purple-5: var(--purple-5);
+  --color-purple-6: var(--purple-6);
+  --color-purple-7: var(--purple-7);
+  --color-purple-8: var(--purple-8);
+  --color-purple-9: var(--purple-9);
+  --color-purple-10: var(--purple-10);
+  --color-purple-11: var(--purple-11);
+  --color-purple-12: var(--purple-12);
+
+  /* Full Green scale */
+  --color-green-1: var(--green-1);
+  --color-green-2: var(--green-2);
+  --color-green-3: var(--green-3);
+  --color-green-4: var(--green-4);
+  --color-green-5: var(--green-5);
+  --color-green-6: var(--green-6);
+  --color-green-7: var(--green-7);
+  --color-green-8: var(--green-8);
+  --color-green-9: var(--green-9);
+  --color-green-10: var(--green-10);
+  --color-green-11: var(--green-11);
+  --color-green-12: var(--green-12);
+
+  /* Full Neutral scale */
+  --color-neutral-1: var(--neutral-1);
+  --color-neutral-2: var(--neutral-2);
+  --color-neutral-3: var(--neutral-3);
+  --color-neutral-4: var(--neutral-4);
+  --color-neutral-5: var(--neutral-5);
+  --color-neutral-6: var(--neutral-6);
+  --color-neutral-7: var(--neutral-7);
+  --color-neutral-8: var(--neutral-8);
+  --color-neutral-9: var(--neutral-9);
+  --color-neutral-10: var(--neutral-10);
+  --color-neutral-11: var(--neutral-11);
+  --color-neutral-12: var(--neutral-12);
+
+  /* Full Honey scale — highlight / marker */
+  --color-honey-1: var(--honey-1);
+  --color-honey-2: var(--honey-2);
+  --color-honey-3: var(--honey-3);
+  --color-honey-4: var(--honey-4);
+  --color-honey-5: var(--honey-5);
+  --color-honey-6: var(--honey-6);
+  --color-honey-7: var(--honey-7);
+  --color-honey-8: var(--honey-8);
+  --color-honey-9: var(--honey-9);
+  --color-honey-10: var(--honey-10);
+  --color-honey-11: var(--honey-11);
+  --color-honey-12: var(--honey-12);
+
+  /* Full Rust scale — main brand */
+  --color-rust-1: var(--rust-1);
+  --color-rust-2: var(--rust-2);
+  --color-rust-3: var(--rust-3);
+  --color-rust-4: var(--rust-4);
+  --color-rust-5: var(--rust-5);
+  --color-rust-6: var(--rust-6);
+  --color-rust-7: var(--rust-7);
+  --color-rust-8: var(--rust-8);
+  --color-rust-9: var(--rust-9);
+  --color-rust-10: var(--rust-10);
+  --color-rust-11: var(--rust-11);
+  --color-rust-12: var(--rust-12);
+
+  /* Full Warm scale */
+  --color-warm-1: var(--warm-1);
+  --color-warm-2: var(--warm-2);
+  --color-warm-3: var(--warm-3);
+  --color-warm-4: var(--warm-4);
+  --color-warm-5: var(--warm-5);
+  --color-warm-6: var(--warm-6);
+  --color-warm-7: var(--warm-7);
+  --color-warm-8: var(--warm-8);
+  --color-warm-9: var(--warm-9);
+  --color-warm-10: var(--warm-10);
+  --color-warm-11: var(--warm-11);
+  --color-warm-12: var(--warm-12);
+
+  /* Semantic aliases */
+  --color-sand: var(--sand);
+  --color-sand-light: var(--sand-light);
+  --color-sand-dark: var(--sand-dark);
+  --color-earth: var(--earth);
+  --color-earth-dark: var(--earth-dark);
+  --color-gold: var(--gold);
+  --color-charcoal: var(--charcoal);
+  --color-text: var(--text);
+
+  /* ═══════════════════════════════════════════════
+     Typography roles — single source of truth.
+     Display  → Space Grotesk      (hero / oversized)
+     Heading  → Space Grotesk      (h1–h4 section titles)
+     Body     → Jost               (paragraphs, lists)
+     Caption  → JetBrains Mono     (ticks / labels / micro)
+
+     Per-page override: add `data-typeface="cormorant"` on a wrapper
+     to switch Display + Heading to Cormorant Garamond for that subtree.
+     The `font-cormorant` utility is also available for one-off explicit
+     Cormorant text regardless of the surrounding theme.
+     ═══════════════════════════════════════════════ */
+  --font-display: var(--font-cd-sans);
+  --font-heading: var(--font-cd-sans);
+  --font-body: var(--font-jost);
+  --font-caption: var(--font-cd-mono);
+  --font-cormorant: var(--font-cormorant);
+
+  /* Claude Design colors */
+  --color-surface: var(--surface);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-tertiary: var(--text-tertiary);
+  --color-action-primary: var(--action-primary);
+  --color-action-primary-soft: var(--action-primary-soft);
+  --color-mark: var(--mark);
+  --color-border-primary: var(--border-primary);
+  --color-border-secondary: var(--border-secondary);
+
+  /* State tokens — exposed as Tailwind utilities */
+  --color-action-primary-hover:  var(--action-primary-hover);
+  --color-action-primary-active: var(--action-primary-active);
+  --color-destructive:           var(--destructive);
+  --color-destructive-hover:     var(--destructive-hover);
+  --color-destructive-soft:      var(--destructive-soft);
+  --color-destructive-bg:        var(--destructive-bg);
+  --color-surface-hover:         var(--surface-hover);
+  --color-surface-soft:          var(--surface-soft);
+  --color-surface-glass:         var(--surface-glass);
+
+  /* Shadows — overrides Tailwind defaults with wooom values */
+  --shadow-xs:    var(--shadow-xs);
+  --shadow-sm:    var(--shadow-sm);
+  --shadow-md:    var(--shadow-md);
+  --shadow-lg:    var(--shadow-lg);
+  --shadow-xl:    var(--shadow-xl);
+  --shadow-inner: var(--shadow-inner);
+
+  /* Easing curves — exposes ease-quick, ease-natural utilities */
+  --ease-quick:   var(--ease-quick);
+  --ease-natural: var(--ease-natural);
+
+  /* Claude Design radii */
+  --radius-cd-sm: 8px;
+  --radius-cd-md: 14px;
+  --radius-cd-lg: 20px;
+
+  /* ═══════════════════════════════════════════════
+     Type scale — single source of truth for sizes,
+     line-heights, and tracking. Every text element
+     on every page should pick a token from this scale.
+
+     Each token bundles font-size + line-height +
+     letter-spacing into one Tailwind utility, e.g.
+     `text-h1` applies all three in one class.
+
+     Display / heading sizes use `clamp()` so they
+     scale fluidly from mobile → desktop. Body and
+     caption sizes are fixed (rem-based, so they
+     follow root font-size if the user zooms).
+
+     Action token = 14px minimum for any interactive
+     text (buttons, nav links, CTAs, footer links).
+     ═══════════════════════════════════════════════ */
+
+  /* Display — hero / oversized */
+  --text-display-2xl: clamp(6rem, 14vw, 12.5rem);   /* 96 → 200 px */
+  --text-display-2xl--line-height: 0.88;
+  --text-display-2xl--letter-spacing: -0.04em;
+
+  --text-display-xl: clamp(4rem, 11vw, 10.5rem);    /* 64 → 168 px */
+  --text-display-xl--line-height: 0.88;
+  --text-display-xl--letter-spacing: -0.035em;
+
+  --text-display-l: clamp(3rem, 9vw, 7.5rem);       /* 48 → 120 px */
+  --text-display-l--line-height: 0.9;
+  --text-display-l--letter-spacing: -0.03em;
+
+  --text-display-m: clamp(2.25rem, 5vw, 5.25rem);   /* 36 → 84 px */
+  --text-display-m--line-height: 0.96;
+  --text-display-m--letter-spacing: -0.03em;
+
+  /* Headings — h1 through h4 */
+  --text-h1: clamp(2.125rem, 4.5vw, 3.5rem);        /* 34 → 56 px */
+  --text-h1--line-height: 1;
+  --text-h1--letter-spacing: -0.02em;
+
+  --text-h2: clamp(1.75rem, 3.2vw, 2.5rem);         /* 28 → 40 px */
+  --text-h2--line-height: 1.05;
+  --text-h2--letter-spacing: -0.02em;
+
+  --text-h3: clamp(1.375rem, 2.4vw, 1.75rem);       /* 22 → 28 px */
+  --text-h3--line-height: 1.1;
+  --text-h3--letter-spacing: -0.015em;
+
+  --text-h4: 1.375rem;                              /* 22 px */
+  --text-h4--line-height: 1.2;
+  --text-h4--letter-spacing: -0.01em;
+
+  /* Body — paragraphs, lists, UI text */
+  --text-body-lead: 1.25rem;                        /* 20 px */
+  --text-body-lead--line-height: 1.5;
+  --text-body-lead--letter-spacing: 0;
+
+  --text-body: 1.0625rem;                           /* 17 px */
+  --text-body--line-height: 1.55;
+  --text-body--letter-spacing: 0;
+
+  --text-body-sm: 0.875rem;                         /* 14 px */
+  --text-body-sm--line-height: 1.55;
+  --text-body-sm--letter-spacing: 0;
+
+  /* Interactive — buttons, nav links, CTAs.
+     Minimum 14 px for accessibility / target legibility. */
+  --text-action: 0.875rem;                          /* 14 px */
+  --text-action--line-height: 1.2;
+  --text-action--letter-spacing: 0.12em;
+
+  /* Caption / Tick — non-interactive micro-labels only.
+     Eyebrows, metadata strips, breadcrumb crumbs.
+     Never use these on a click target. */
+  --text-caption: 0.75rem;                          /* 12 px */
+  --text-caption--line-height: 1.4;
+  --text-caption--letter-spacing: 0.02em;
+
+  --text-tick: 0.625rem;                            /* 10 px */
+  --text-tick--line-height: 1.2;
+  --text-tick--letter-spacing: 0.12em;
+}
+
+/* Default body type — 16px / 1em base, light weight Jost. */
+body {
+  background: var(--earth-12);
+  color: var(--text);
+  font-family: var(--font-body), sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
+  font-weight: 300;
+  overflow-x: hidden;
+}
+
+/* ═══════════════════════════════════════════════
+   Per-page typeface override — Cormorant Garamond.
+   Apply `data-typeface="cormorant"` on any wrapper element to swap
+   Display + Heading typography to Cormorant for that subtree.
+   `@theme inline` bakes utility values at build time, so a CSS-var
+   override is not enough — we re-target the utilities directly.
+   ═══════════════════════════════════════════════ */
+[data-typeface="cormorant"] :where(.font-display, .font-heading),
+[data-typeface="cormorant"]:where(.font-display, .font-heading) {
+  font-family: var(--font-cormorant), serif;
+}
+
+/* ═══════════════════════════════════════════════
+   Editorial column — responsive page padding utility
+   Replaces the repeated `mx-auto max-w-[1440px] px-8`
+   pattern with a single, mobile-first version.
+   ═══════════════════════════════════════════════ */
+@utility cd-page {
+  margin-inline: auto;
+  max-width: 1440px;
+  padding-inline: 1rem;        /* 16px on mobile */
+  @media (width >= 40rem) {
+    padding-inline: 1.5rem;    /* 24px ≥ sm */
+  }
+  @media (width >= 64rem) {
+    padding-inline: 2rem;      /* 32px ≥ lg */
+  }
+}
+
+/* ═══════════════════════════════════════════════
+   Reduced motion — global guardrail
+   Per PRODUCT.md "Motion" section: decorative motion
+   snaps to final state under prefers-reduced-motion.
+   Framer-motion-driven motion values are handled at
+   the component level via useReducedMotion().
+   `*` doesn't match newer pseudo-elements like
+   ::details-content, so they're listed explicitly.
+   ═══════════════════════════════════════════════ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after,
+  details::details-content {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════
+   Native <details> body height animation
+   Used by the FAQ accordion on /retreat/couples.
+   Animates the content area open/closed via the
+   ::details-content pseudo-element, with
+   interpolate-size unlocking transitions to/from
+   `auto`. Chrome 131+ / Safari 18+ — older browsers
+   fall back to instant open/close, acceptable for
+   the sandbox. iOS-style curve matches the
+   PRODUCT.md "natural" easing direction.
+   ═══════════════════════════════════════════════ */
+:root {
+  interpolate-size: allow-keywords;
+}
+
+details::details-content {
+  block-size: 0;
+  overflow: clip;
+  opacity: 0;
+  transition:
+    block-size 320ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 280ms cubic-bezier(0.32, 0.72, 0, 1),
+    content-visibility 320ms allow-discrete;
+  transition-behavior: allow-discrete;
+}
+
+details[open]::details-content {
+  block-size: auto;
+  opacity: 1;
+}
