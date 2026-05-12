@@ -33,6 +33,7 @@ import {
   LUNAR_14_STRIP,
   type NewsChapter,
 } from "@/content/news";
+import { fetchArticlesFeed, type CmsChapter } from "@/lib/api";
 
 // ─── Logo flip ────────────────────────────────────────────────────────────────
 
@@ -268,7 +269,7 @@ function Masthead({
 function FeaturedArticle({ c }: { c: NewsChapter }) {
   return (
     <a
-      href="/article/northern-lights-in-september"
+      href={c.slug ? `/article/${c.slug}` : '#'}
       className="group flex flex-col"
     >
       <Plate src={c.img} className="w-full h-[440px]" />
@@ -293,9 +294,9 @@ function FeaturedArticle({ c }: { c: NewsChapter }) {
 
 // ─── Hero section ─────────────────────────────────────────────────────────────
 
-function Hero() {
-  const featured = NEWS_CHAPTERS[0];
-  const popular = [...NEWS_CHAPTERS]
+function Hero({ chapters }: { chapters: NewsChapter[] }) {
+  const featured = chapters[0];
+  const popular = [...chapters]
     .sort((a, b) => b.views - a.views)
     .slice(0, 5);
 
@@ -330,7 +331,7 @@ function RankedItem({
 }) {
   return (
     <a
-      href="/article/northern-lights-in-september"
+      href={c.slug ? `/article/${c.slug}` : '#'}
       className="group flex items-start gap-4 py-4 border-b border-border-primary"
     >
       <div
@@ -402,14 +403,14 @@ function RankedColumn({
 
 // ─── Index table ──────────────────────────────────────────────────────────────
 
-function IndexTable() {
+function IndexTable({ chapters }: { chapters: NewsChapter[] }) {
   const [filter, setFilter] = useState("All");
   const cats = [
     "All",
-    ...Array.from(new Set(NEWS_CHAPTERS.map((c) => c.cat))),
+    ...Array.from(new Set(chapters.map((c) => c.cat))),
   ];
   // Hero already shows CHAPTERS[0]; this grid shows the rest
-  const rest = NEWS_CHAPTERS.slice(1);
+  const rest = chapters.slice(1);
   const shown = filter === "All" ? rest : rest.filter((c) => c.cat === filter);
 
   return (
@@ -469,7 +470,7 @@ function IndexTable() {
             <BlogCard
               key={c.num}
               size="lg"
-              href="/article/northern-lights-in-september"
+              href={c.slug ? `/article/${c.slug}` : '#'}
               image={c.img}
               category={c.cat}
               date={c.date}
@@ -489,7 +490,7 @@ function IndexTable() {
           {shown.slice(2).map((c) => (
             <BlogCard
               key={c.num}
-              href="/article/northern-lights-in-september"
+              href={c.slug ? `/article/${c.slug}` : '#'}
               image={c.img}
               category={c.cat}
               date={c.date}
@@ -589,13 +590,39 @@ function Colophon() {
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
+function cmsChapterToNews(c: CmsChapter): NewsChapter {
+  return {
+    num: c.num,
+    cat: c.cat,
+    title: c.title,
+    excerpt: c.excerpt,
+    by: c.by,
+    date: c.date,
+    read: c.read,
+    img: c.img,
+    loc: c.loc,
+    slug: c.slug,
+    views: c.views,
+  };
+}
+
 export default function HomePage() {
   const heroSlotRef = useRef<HTMLDivElement | null>(null);
   const navSlotRef = useRef<HTMLDivElement | null>(null);
   const { scrollY } = useScroll();
-  // Site label fades over the same range as the LogoFlip animation, so the
-  // wordmark arrives in the nav as the label disappears.
   const labelOpacity = useTransform(scrollY, [0, FLIP_RANGE], [1, 0]);
+
+  const [chapters, setChapters] = useState<NewsChapter[]>(NEWS_CHAPTERS);
+
+  useEffect(() => {
+    fetchArticlesFeed('is', 20)
+      .then((res) => {
+        if (res.data.length > 0) setChapters(res.data.map(cmsChapterToNews));
+      })
+      .catch(() => {
+        // fall back to static data on error
+      });
+  }, []);
 
   return (
     <div
@@ -605,8 +632,8 @@ export default function HomePage() {
       <SiteNav labelOpacity={labelOpacity} wordmarkSlotRef={navSlotRef} />
 
       <Masthead heroSlotRef={heroSlotRef} />
-      <Hero />
-      <IndexTable />
+      <Hero chapters={chapters} />
+      <IndexTable chapters={chapters} />
       <Newsletter />
       <Colophon />
 

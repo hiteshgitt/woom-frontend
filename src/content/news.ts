@@ -20,6 +20,8 @@ export type NewsChapter = {
   img: string;
   loc: string;
   views: number;
+  /** URL slug for the article detail page */
+  slug?: string;
 };
 
 export type NewsCategory = {
@@ -47,6 +49,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "12",
     img: "img-northern-lights.webp",
     loc: "Hvalfjörður",
+    slug: "northern-lights-in-september",
     views: 11420,
   },
   {
@@ -60,6 +63,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "7",
     img: "img-reconnect.webp",
     loc: "Kleif Farm",
+    slug: "how-to-reconnect-with-your-partner",
     views: 8340,
   },
   {
@@ -73,6 +77,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "6",
     img: "img-hvammsvik.webp",
     loc: "Hvammsvík",
+    slug: "hvammsvik-hot-springs",
     views: 6140,
   },
   {
@@ -86,6 +91,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "8",
     img: "img-invest-relationship.webp",
     loc: "Iceland",
+    slug: "invest-in-a-relationship",
     views: 5420,
   },
   {
@@ -99,6 +105,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "5",
     img: "img-tomas-dancing.webp",
     loc: "Iceland",
+    slug: "the-man-who-gets-people-dancing",
     views: 3870,
   },
   {
@@ -112,6 +119,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "7",
     img: "img-couple-questions.webp",
     loc: "Iceland",
+    slug: "questions-most-couples-never-find-time-for",
     views: 9870,
   },
   {
@@ -125,6 +133,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "9",
     img: "img-shamanic-drum.webp",
     loc: "Reykjavík",
+    slug: "elin-ellingsen-on-shamanic-healing",
     views: 4820,
   },
   {
@@ -138,6 +147,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "8",
     img: "img-busy-couples.webp",
     loc: "Iceland",
+    slug: "why-busy-couples-stop-connecting",
     views: 7620,
   },
   {
@@ -151,6 +161,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "6",
     img: "img-romantic-retreat.webp",
     loc: "Kleif Farm",
+    slug: "the-most-romantic-retreat-in-iceland",
     views: 12180,
   },
   {
@@ -164,6 +175,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "5",
     img: "img-fire-ceremony-real.webp",
     loc: "Kleif Farm",
+    slug: "what-is-a-fire-ceremony",
     views: 2150,
   },
   {
@@ -177,6 +189,7 @@ export const NEWS_CHAPTERS: NewsChapter[] = [
     read: "6",
     img: "img-iceland-perfect.webp",
     loc: "Hvalfjörður",
+    slug: "why-iceland-is-the-perfect-destination",
     views: 6890,
   },
 ];
