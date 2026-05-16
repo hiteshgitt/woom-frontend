@@ -5,6 +5,7 @@ import {
   Space_Grotesk,
   JetBrains_Mono,
 } from "next/font/google";
+import { LangProvider } from "@/lib/i18n";
 import "./globals.css";
 
 // Wooom base fonts
@@ -55,7 +56,9 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${fontVars} antialiased`}>{children}</body>
+      <body className={`${fontVars} antialiased`}>
+        <LangProvider>{children}</LangProvider>
+      </body>
     </html>
   );
 }

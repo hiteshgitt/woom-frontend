@@ -133,7 +133,7 @@ function Hero({ r }: { r: Retreat }) {
       </div>
 
       {/* big hero image with quote */}
-      <Plate src={r.heroImage} variant="hero" rounded="lg" className="h-[540px]">
+      <Plate src={r.heroImage} variant="hero" className="h-[540px]">
         <div className="flex flex-col justify-end h-full p-8">
           <div className="flex items-end justify-between text-surface">
             <div>
@@ -189,7 +189,6 @@ function AlternatingBlock({
           <div className={imageFirst ? "col-span-6 order-1" : "col-span-6 order-2"}>
             <Plate
               src={s.image}
-              rounded="lg"
               className="w-full aspect-[4/3]"
               aria-label={s.imageAlt}
             />
@@ -242,7 +241,6 @@ function PhotoStrip({ data }: { data: PhotoStripData }) {
             <Plate
               key={img.src}
               src={img.src}
-              rounded="md"
               className="w-[440px] aspect-[3/4] shrink-0 snap-start"
               aria-label={img.alt}
             />
@@ -267,31 +265,26 @@ function PhotoGrid({ data }: { data: PhotoStripData }) {
       <div className="grid grid-cols-1 md:grid-cols-12 gap-4">
         <Plate
           src={data.images[0].src}
-          rounded="md"
           className="col-span-7 h-[460px]"
           aria-label={data.images[0].alt}
         />
         <Plate
           src={data.images[1].src}
-          rounded="md"
           className="col-span-5 h-[460px]"
           aria-label={data.images[1].alt}
         />
         <Plate
           src={data.images[2].src}
-          rounded="md"
           className="col-span-4 h-[340px]"
           aria-label={data.images[2].alt}
         />
         <Plate
           src={data.images[3].src}
-          rounded="md"
           className="col-span-4 h-[340px]"
           aria-label={data.images[3].alt}
         />
         <Plate
           src={data.images[4].src}
-          rounded="md"
           className="col-span-4 h-[340px]"
           aria-label={data.images[4].alt}
         />
@@ -329,7 +322,6 @@ function GuidesSection({
                 <Plate
                   src={g.image}
                   bw
-                  rounded="md"
                   className="w-full aspect-[3/4]"
                   aria-label={g.name}
                 />

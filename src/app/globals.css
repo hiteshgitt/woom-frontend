@@ -403,6 +403,11 @@
   --text-action--line-height: 1.2;
   --text-action--letter-spacing: 0.12em;
 
+  /* Interactive — compact buttons (32 px tall): lang toggle, login/signup, secondary nav. */
+  --text-action-sm: 0.75rem;                        /* 12 px */
+  --text-action-sm--line-height: 1.2;
+  --text-action-sm--letter-spacing: 0.12em;
+
   /* Caption / Tick — non-interactive micro-labels only.
      Eyebrows, metadata strips, breadcrumb crumbs.
      Never use these on a click target. */

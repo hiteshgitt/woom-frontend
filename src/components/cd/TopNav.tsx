@@ -65,7 +65,7 @@ export function TopNav({ left, center, right, revealAt, className }: TopNavProps
       }
       style={{ willChange: "transform, opacity, filter" }}
       className={clsx(
-        "fixed top-0 left-0 right-0 z-40 bg-surface-glass backdrop-blur-[8px] border-b border-border-primary",
+        "bg-surface-glass backdrop-blur-[8px] border-b border-border-primary",
         className,
       )}
     >
